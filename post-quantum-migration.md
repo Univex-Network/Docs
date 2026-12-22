@@ -21,7 +21,7 @@ Post-Quantum Migration & Quantum Wallet Architecture
 
 Replace the placeholder URL below with your public GitHub repository containing your Remix `.sol` contracts:
 
-- **Repository URL:** `https://github.com/<YOUR-GITHUB-USERNAME>/<YOUR-REPO-NAME>`
+- **Repository URL:** `https://github.com/Univex-Network/Docs/tree/main/contracts`
 - **Recommended folders:**
   - `/contracts/` — Remix `.sol` files for UVX (`0x9685...f3cb`) and DEX Pool (`0xe6aa...91d0`)
   - `src/utils/pqc.ts` — Agile PQC suite registry, dual-hash `pqc2s*` seals, ERC-4337 `verifyPQSignature` envelope encoder, FHE blinded amount commitments, ephemeral ECDH P-256 + SHA-512 KEX probe, and on-chain epoch key derivation
@@ -109,7 +109,7 @@ sequenceDiagram
 - **Chain ID:** `7932` (`0x1efc`) · Native Symbol: `UNIVEX`
 - **Block Explorer:** https://explorer.univexnetwork.org
 - **Price API:** https://explorer.univexnetwork.org/price_api.php
-- **Faucet:** https://faucet.univexnetwork.org
+- **Faucet:****
 - **Live Web Wallet Preview:** https://store.univexnetwork.org
 - **Android Package ID:** `org.univexnetwork.univexwallet`
 - **Privacy Policy:** https://api.univexnetwork.org/php-admin-panel/privacy/
