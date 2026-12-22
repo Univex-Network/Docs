@@ -1,7 +1,7 @@
 # Univex Wallet — Quantum-Resistant Architecture & Technical Verification
 
-> Ready-to-upload GitHub documentation (`README.md`) with verified **Univex Network (Chain ID 7932)** contracts, honest cryptographic specification, Mermaid architecture diagrams, and live links.
 
+Post-Quantum Migration & Quantum Wallet Architecture
 ---
 
 ## 1. Verified Contract Addresses (Univex Network · Chain ID `7932` / `0x1efc`)
