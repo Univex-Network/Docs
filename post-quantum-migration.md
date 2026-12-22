@@ -110,7 +110,7 @@ sequenceDiagram
 - **Block Explorer:** https://explorer.univexnetwork.org
 - **Price API:** https://explorer.univexnetwork.org/price_api.php
 - **Faucet:** https://faucet.univexnetwork.org
-- **Live Web Wallet Preview:** https://ais-pre-ryfh4wk7ql2jus42puccex-858816703461.asia-east1.run.app
+- **Live Web Wallet Preview:** https://store.univexnetwork.org
 - **Android Package ID:** `org.univexnetwork.univexwallet`
 - **Privacy Policy:** https://api.univexnetwork.org/php-admin-panel/privacy/
-- **Interactive HTML Docs (with SVG Diagrams):** `/quantum-docs/index.html`
+- **Interactive HTML Docs (with SVG Diagrams):** `https://api.univexnetwork.org/quantum-docs/index.html`
